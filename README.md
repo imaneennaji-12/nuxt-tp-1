@@ -3,7 +3,7 @@
 Mini-boutique en ligne réalisée dans le cadre du **TP 1 – Specialized Platform Development 2** (ENSAS – GIIA).
 L'application affiche des produits récupérés depuis l'API publique [FakeStoreAPI](https://fakestoreapi.com) et permet de consulter la fiche détaillée de chacun.
 
-🔗 **Démo en ligne** : https://VOTRE-SITE.netlify.app](https://nuxt-tp-1-wzv7.netlify.app/)
+🔗 **Démo en ligne** : (https://nuxt-tp-1-wzv7.netlify.app/)
 📦 **Code source** : https://github.com/imaneennaji-12/nuxt-tp-1
 
 ---
